@@ -1,4 +1,4 @@
-#include <stdio.h>
+‎#include <stdio.h>
 #include <string.h>
 #define MAX_ITEMS 100
 // Each item has a code, name, quantity, price and reorder level.
