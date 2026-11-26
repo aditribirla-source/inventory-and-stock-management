@@ -11,8 +11,8 @@ Inventory and Stock Management System A simple menu-driven C project for a secon
 9. Sort items by name, quantity or price.
 10. Display the inventory report and total stock value. DSA concepts used
 
-Array: All items are stored in an array of structures with a maximum of 100 items.
-Linear Search: The program checks the array one item at a time to find an item code or name.
-Bubble Sort: The program sorts items by comparing adjacent elements and swapping them when needed.
-Array insertion: A new item is stored at the next empty array position.
-Array deletion: After deleting an item, the later elements are shifted one position to the left.
+•Array: All items are stored in an array of structures with a maximum of 100 items.
+•Linear Search: The program checks the array one item at a time to find an item code or name.
+•Bubble Sort: The program sorts items by comparing adjacent elements and swapping them when needed.
+•Array insertion: A new item is stored at the next empty array position.
+•Array deletion: After deleting an item, the later elements are shifted one position to the left.
